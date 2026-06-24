@@ -1,0 +1,24 @@
+部署思路：
+
+手机独立运行的关键不是把文件复制到手机，而是要有一个 HTTPS 网址。
+原因：PWA 的安装、离线缓存、添加到主屏幕，通常需要 HTTPS 环境。
+
+你可以使用任意静态网页托管平台，上传本文件夹里的这些文件：
+- index.html
+- app.js
+- style.css
+- sqlite_reader.js
+- manifest.webmanifest
+- sw.js
+- icons 文件夹
+
+部署成功后，手机访问类似：
+https://你的域名/index.html
+
+然后在手机浏览器中选择：
+添加到主屏幕 / 安装应用
+
+注意：
+- 不要上传你的 qinghe.db 到网页空间。
+- qinghe.db 是你的个人账单数据，只在手机端手动导入。
+- 网页空间只放空的软件代码。

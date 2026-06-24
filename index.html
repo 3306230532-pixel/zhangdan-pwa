@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#126a4f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="账单" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <title>账单 PWA V3.0 Phone Standalone</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./style.css?v=3.0" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div>
+        <div class="app-title">账单</div>
+        <div class="app-subtitle"><span id="bookNameTop">默认账本</span> · 手机独立版 V3.0 · 手机可单独记账 · 本地保存</div>
+      </div>
+      <div class="top-actions"><button class="ghost-btn" id="bookBtn">账本</button><button class="ghost-btn" id="installBtn" hidden>安装</button></div>
+    </header>
+    <main id="page" class="page"></main>
+    <nav class="bottom-nav" aria-label="底部导航">
+      <button data-route="home" class="nav-item active"><span>⌂</span><b>首页</b></button>
+      <button data-route="add" class="nav-item"><span>＋</span><b>记一笔</b></button>
+      <button data-route="accounts" class="nav-item"><span>▣</span><b>账户</b></button>
+      <button data-route="bills" class="nav-item"><span>☷</span><b>账单</b></button>
+      <button data-route="settings" class="nav-item"><span>⚙</span><b>设置</b></button>
+    </nav>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast"></div>
+  <script src="./sqlite_reader.js?v=3.0"></script>
+  <script src="./app.js?v=3.0"></script>
+</body>
+</html>
